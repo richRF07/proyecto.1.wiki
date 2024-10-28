@@ -1,64 +1,41 @@
-#### ### Nuestro grupo se constituirá como una Sociedad de Responsabilidad Limitada **(SRL).** Los socios fundadores serán Nahuel Bima y Francisco Núñez. Francisco Núñez tomará el rol de **CEO** gracias a su sólida experiencia en liderazgo y gestión.
+# Legislación Aplicable# # 
 
-**El contrato de constitución de la SRL abordará los siguientes puntos clave:**
+## En cumplimiento con la Ley de Protección de Datos Personales (Ley 25.326) y el Código Penal Argentino, es fundamental destacar que la divulgación no 
+autorizada de información personal puede conllevar sanciones severas. Nuestro compromiso es garantizar la privacidad y la seguridad de los datos de todas las personas con las que interactuamos.## 
 
-**Participación Accionaria: **Se detallará cómo se repartirán las participaciones entre los socios, para que todos estén claros sobre sus derechos y obligaciones.
+### ### Uso No Autorizado del Código de la Empresa### 
 
-Roles y Responsabilidades: Se definirán claramente los roles y responsabilidades de cada socio, estableciendo quién se encargará de qué tareas y cómo se tomarán las decisiones importantes.
+# # Si alguien utiliza el código de la empresa para fines personales sin autorización:# 
 
-Cláusulas de Confidencialidad: Se implementarán medidas para proteger la información interna, asegurándonos de que todos los datos sensibles permanezcan seguros.
+## Acción Legal:## 
 
-Propiedad Intelectual: Se establecerán reglas para el uso del código y otros desarrollos, garantizando que los derechos de propiedad intelectual estén bien protegidos.
+Tomaremos medidas legales por violación de propiedad intelectual y uso indebido de nuestros recursos. Creemos en la protección de nuestro trabajo y en la responsabilidad de cada miembro de nuestro equipo.
 
-Resolución de Conflictos: Tendremos mecanismos para resolver disputas internas de manera justa, incluyendo mediación y arbitraje si es necesario.
+Legislación Aplicable: La Ley de Propiedad Intelectual (Ley 11.723) defiende nuestros derechos sobre el código. Además, el Código Penal Argentino establece sanciones para la apropiación indebida.
 
-Cláusulas de No Competencia: Se definirán restricciones para evitar que los socios trabajen en proyectos que compitan directamente con nuestra empresa, tanto mientras estén con nosotros como por un tiempo después de su salida.
+### Adulteración de la Base de Datos Externamente### 
 
-Matriculación para Ejercer la Profesión:
+## Si la base de datos es manipulada por terceros:## 
 
-Como estamos en las etapas iniciales, aún no contamos con matrícula legalizada. Obtenerla será esencial para cumplir con las regulaciones y poder operar de manera legal.
+Instrumento Legal: Actuaremos conforme a la Ley de Delitos Informáticos (Ley 26.388), que condena el acceso no autorizado y la alteración de datos. La seguridad de nuestra información es prioritaria y haremos todo lo necesario para protegerla.
 
-**Penalización por No Matriculación:**
+# # Negligencia de Programadores# 
 
-**Si algún integrante no completa la matriculación requerida:**
+##  En caso de negligencia por parte de los programadores:## 
 
-Penalización: Esa persona no podrá ejercer su profesión legalmente y podría enfrentar sanciones, como multas o la prohibición de ejercer hasta que regularice su situación.
-Divulgación de Datos Internos:
+### Instrumento Legal: ### 
+Aplicaremos las disposiciones de la Ley de Defensa del Consumidor (Ley 24.240) y del contrato de trabajo correspondiente. Creemos en la formación continua y la responsabilidad profesional.
 
-Si alguien divulga información interna sin permiso:
+### ### Responsable: La empresa podrá iniciar procedimientos internos para abordar la situación y, si es necesario, tomar acciones legales contra el programador responsable. Nuestro objetivo es aprender y mejorar constantemente.
 
-Acción Legal: Podemos tomar acciones legales contra la persona por romper la cláusula de confidencialidad en el contrato de trabajo y el contrato social.
+## Reemplazo del Sistema por Otro Proveedor## 
 
-Legislación Aplicable: De acuerdo con la Ley de Protección de Datos Personales (Ley 25.326) y el Código Penal Argentino, la divulgación no autorizada puede llevar a sanciones severas.
+### Si un cliente decide cambiar de proveedor para el sistema:### 
 
-Reutilización del Código para Fines Personales:
+### Acción Ética: Nuestra SRL se compromete a:### 
 
-Si alguien usa el código de la empresa para fines personales sin autorización:
+Facilitar la transición proporcionando toda la documentación y el soporte necesarios.
+Respetar la decisión del cliente, actuando de manera profesional y ética en todo momento.
+Mantener una comunicación clara y abierta con colegas y empleados sobre el cambio, asegurando el cumplimiento de todas las obligaciones contractuales hasta el final del contrato.
+Valoramos la confianza de nuestros clientes y nos esforzamos por hacer de cada transición un proceso fluido y respetuoso.
 
-Acción Legal: Iniciaremos una demanda por violación de propiedad intelectual y uso indebido de nuestros recursos.
-
-Legislación Aplicable: La Ley de Propiedad Intelectual (Ley 11.723) protege nuestros derechos sobre el código, y el Código Penal Argentino puede imponer sanciones por apropiación indebida.
-
-**Adulteración de la Base de Datos Externamente:**
-
-**Si la base de datos es manipulada por terceros:**
-
-Instrumento Legal: Usaremos la Ley de Delitos Informáticos (Ley 26.388), que castiga el acceso no autorizado y la alteración de datos.
-# # # Negligencia de Programadores:
-
-### En caso de negligencia por parte de los programadores:
-
-### Instrumento Legal: Aplicaremos las disposiciones de la Ley de Defensa del Consumidor (Ley 24.240) y del contrato de trabajo correspondiente.
-
-## Responsable: La empresa podrá iniciar procedimientos internos y, si es necesario, tomar acciones legales contra el programador responsable.
-
-**Reemplazo del Sistema por Otro Proveedor:**
-
-
-**Si un cliente decide cambiar de proveedor para el sistema:**
-
-## **Acción Ética: Nuestra SRL se compromete a:**
-
-### Facilitar la transición proporcionando toda la documentación y soporte necesarios.
-Respetar la decisión del cliente y actuar de manera profesional en todo momento.
-Mantener una comunicación clara con colegas y empleados sobre el cambio y asegurar el cumplimiento de todas las obligaciones contractuales hasta el final del contrato.
